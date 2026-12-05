@@ -1,0 +1,14 @@
+bin/
+obj/
+**/bin/
+**/obj/
+
+.vs/
+.idea/
+*.user
+*.suo
+
+libs/
+**/libs/
+
+*.log
